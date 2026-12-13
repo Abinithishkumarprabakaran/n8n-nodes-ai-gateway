@@ -18,12 +18,7 @@ import type { GatewayState, LatencyTracker } from '../usage/LatencyTracker';
  *   rest in priority order.
  */
 export type RoutingStrategy =
-	| 'direct'
-	| 'priority'
-	| 'roundRobin'
-	| 'singleProvider'
-	| 'lowestCost'
-	| 'manual';
+	'direct' | 'priority' | 'roundRobin' | 'singleProvider' | 'lowestCost' | 'manual';
 
 export interface CandidateInput {
 	provider: ProviderId;
