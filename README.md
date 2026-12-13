@@ -1,4 +1,4 @@
-# n8n-nodes-llm-gateway
+# @nithishkumarak/n8n-nodes-llm-gateway
 
 An **AI Gateway** node for [n8n](https://n8n.io). It sends a prompt to OpenAI, Anthropic, Google Gemini, Groq or DeepSeek through one interface and returns one standard response shape, whichever provider answered.
 
@@ -10,7 +10,7 @@ On top of a single call it adds:
 - **Provider health checks** and **model listing**.
 - **Token usage and cost estimates**, based on prices you configure.
 
-> **Package name.** The npm name `n8n-nodes-ai-gateway` was already taken, so this package is published as `n8n-nodes-llm-gateway`. The node is still called **AI Gateway** in the n8n editor.
+> **Package name.** The package is published under a scope, as `@nithishkumarak/n8n-nodes-llm-gateway`. `n8n-nodes-ai-gateway` was already taken, and npm rejected `n8n-nodes-llm-gateway` as too similar to an existing package. The node is still called **AI Gateway** in the n8n editor.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
@@ -32,7 +32,7 @@ On top of a single call it adds:
 
 ## Installation
 
-Follow n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and enter `n8n-nodes-llm-gateway` as the package name.
+Follow n8n's [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and enter `@nithishkumarak/n8n-nodes-llm-gateway` as the package name.
 
 This is an **unverified** community node: it can be installed on self-hosted n8n but is not offered on n8n Cloud. [docs/VERIFICATION_CHECKLIST.md](docs/VERIFICATION_CHECKLIST.md) explains why.
 

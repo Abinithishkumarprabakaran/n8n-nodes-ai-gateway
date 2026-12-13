@@ -1,5 +1,5 @@
 {
-	"name": "n8n-nodes-llm-gateway",
+	"name": "@nithishkumarak/n8n-nodes-llm-gateway",
 	"version": "0.1.0",
 	"description": "AI Gateway node for n8n: call OpenAI, Anthropic, Google Gemini, Groq and DeepSeek through one interface, with routing strategies, retries, automatic fallback, health checks and token/cost tracking",
 	"license": "MIT",
@@ -44,7 +44,8 @@
 		"prepublishOnly": "n8n-node prerelease"
 	},
 	"files": [
-		"dist"
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
 	],
 	"publishConfig": {
 		"access": "public",

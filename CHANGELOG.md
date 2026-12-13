@@ -6,7 +6,7 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## [0.1.0] - 2026-12-14
 
-First release.
+First release, published as `@nithishkumarak/n8n-nodes-llm-gateway`.
 
 ### Added
 

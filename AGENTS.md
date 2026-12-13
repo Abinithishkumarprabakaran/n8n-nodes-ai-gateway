@@ -109,7 +109,7 @@ regarding building community nodes:
 - https://docs.n8n.io/integrations/creating-nodes/build/reference/
 - https://docs.n8n.io/integrations/creating-nodes/build/reference/ux-guidelines/
 
-## This project: AI Gateway (`n8n-nodes-llm-gateway`)
+## This project: AI Gateway (`@nithishkumarak/n8n-nodes-llm-gateway`)
 
 A programmatic node that calls OpenAI, Anthropic, Gemini, Groq and DeepSeek
 through one interface, with routing, retries, fallback, health checks and cost

@@ -13,10 +13,10 @@ Since **1 May 2026**, n8n requires every community node to be published from a G
    git remote add origin https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway.git
    git push -u origin main
    ```
-3. **Check the npm name.** It is `n8n-nodes-llm-gateway`, because `n8n-nodes-ai-gateway` is already taken. Check it again just before the first publish:
+3. **Check the npm name.** It is `@nithishkumarak/n8n-nodes-llm-gateway`, scoped to the npm user `nithishkumarak`. `n8n-nodes-ai-gateway` is taken, and npm rejected `n8n-nodes-llm-gateway` with `E403 … Package name too similar to existing package n8n-nodes-llmgateway`: npm compares unscoped names with punctuation removed. A scoped name avoids that check. Check it again just before the first publish:
 
    ```bash
-   npm view n8n-nodes-llm-gateway   # "404 Not Found" means the name is still free
+   npm view @nithishkumarak/n8n-nodes-llm-gateway   # "404 Not Found" means the name is still free
    ```
 
 4. **Set up authentication.** Choose one of these:
@@ -59,7 +59,7 @@ npm run release
 
 `n8n-node release` uses release-it. It runs lint and build, asks for the version bump, commits, tags and pushes. The pushed tag (for example `0.1.0`) starts `publish.yml`, which publishes to npm with provenance.
 
-**The first version may be staged.** npm can put a new package into staged publishing. A `0.0.0-stage` placeholder goes live, and the real version only becomes `latest` after you approve it on npmjs.com. If `npm view n8n-nodes-llm-gateway` shows only the placeholder after the workflow succeeds, look for the pending approval in the package's page on npmjs.com.
+**The first version may be staged.** npm can put a new package into staged publishing. A `0.0.0-stage` placeholder goes live, and the real version only becomes `latest` after you approve it on npmjs.com. If `npm view @nithishkumarak/n8n-nodes-llm-gateway` shows only the placeholder after the workflow succeeds, look for the pending approval in the package's page on npmjs.com.
 
 After it publishes, check two things:
 
@@ -67,13 +67,13 @@ After it publishes, check two things:
 - the result of n8n's scanner:
 
   ```powershell
-  npx @n8n/scan-community-package n8n-nodes-llm-gateway
+  npx @n8n/scan-community-package @nithishkumarak/n8n-nodes-llm-gateway
   ```
 
   On Windows, run the scanner from **PowerShell**, not Git Bash. Git Bash's GNU `tar` reads a `C:\…` path as a remote host and the scan fails; PowerShell uses Windows' own `tar`.
 
 ## Getting the node in front of users
 
-Self-hosted n8n users install it by name: **Settings → Community Nodes → Install → `n8n-nodes-llm-gateway`**.
+Self-hosted n8n users install it by name: **Settings → Community Nodes → Install → `@nithishkumarak/n8n-nodes-llm-gateway`**.
 
 The package **cannot currently be verified** for n8n Cloud, because it integrates several third-party services. [VERIFICATION_CHECKLIST.md](VERIFICATION_CHECKLIST.md) has the details. Submitting it through the n8n Creator Portal is therefore not expected to succeed unless the package is split.

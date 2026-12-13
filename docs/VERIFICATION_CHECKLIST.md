@@ -22,7 +22,7 @@ It can still be **published to npm and installed as an unverified community node
 
 | Requirement | Status | Evidence |
 |---|---|---|
-| Package name `n8n-nodes-…` | ✅ | `n8n-nodes-llm-gateway` |
+| Package name `n8n-nodes-…` or `@scope/n8n-nodes-…` | ✅ | `@nithishkumarak/n8n-nodes-llm-gateway` |
 | `n8n-community-node-package` keyword | ✅ | `package.json` → `keywords` |
 | MIT license | ✅ | `LICENSE.md`, `package.json` → `license` |
 | No runtime dependencies | ✅ | `package.json` has only `devDependencies` and the `n8n-workflow` peer dependency |
@@ -40,7 +40,7 @@ It can still be **published to npm and installed as an unverified community node
 | English UI text, n8n UX conventions | ✅ | Linted; display names in Title Case |
 | README in the package | ✅ | `README.md` |
 | Published via GitHub Actions with provenance | ⏳ Configured, not yet done | `.github/workflows/publish.yml`; see [PUBLISHING.md](PUBLISHING.md) |
-| `npx @n8n/scan-community-package n8n-nodes-llm-gateway` passes | ⏳ Not run | The scanner works on published packages |
+| `npx @n8n/scan-community-package @nithishkumarak/n8n-nodes-llm-gateway` passes | ⏳ Not run | The scanner works on published packages |
 | **One third-party service per package** | ❌ **Fails** | Five providers by design |
 | Does not compete with n8n paid features | ⚠️ Uncertain | n8n ships its own AI and model nodes |
 | Tested in a running n8n instance | ⏳ Not done | See the manual test plan in [PUBLISHING.md](PUBLISHING.md). What has run so far: the automated tests, lint, the build, and a load check. The load check loaded the built `dist/` node and resolved its parameters, credential display rules and per-operation options with `n8n-workflow`'s `NodeHelpers`. |
