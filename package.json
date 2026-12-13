@@ -1,0 +1,74 @@
+{
+	"name": "n8n-nodes-llm-gateway",
+	"version": "0.1.0",
+	"description": "AI Gateway node for n8n: call OpenAI, Anthropic, Google Gemini, Groq and DeepSeek through one interface, with routing strategies, retries, automatic fallback, health checks and token/cost tracking",
+	"license": "MIT",
+	"homepage": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"ai",
+		"llm",
+		"gateway",
+		"openai",
+		"anthropic",
+		"claude",
+		"gemini",
+		"groq",
+		"deepseek",
+		"fallback",
+		"routing"
+	],
+	"author": {
+		"name": "Abinithish Kumar Prabakaran",
+		"email": "118879118+Abinithishkumarprabakaran@users.noreply.github.com",
+		"url": "https://nithishkumar.dev"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway.git"
+	},
+	"bugs": {
+		"url": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"typecheck": "tsc -p tsconfig.test.json",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/AiGatewayOpenAiApi.credentials.js",
+			"dist/credentials/AiGatewayAnthropicApi.credentials.js",
+			"dist/credentials/AiGatewayGeminiApi.credentials.js",
+			"dist/credentials/AiGatewayGroqApi.credentials.js",
+			"dist/credentials/AiGatewayDeepSeekApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/AiGateway/AiGateway.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.5",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3",
+		"vitest": "5.1.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

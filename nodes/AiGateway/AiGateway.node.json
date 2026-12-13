@@ -1,0 +1,29 @@
+{
+	"node": "n8n-nodes-llm-gateway.aiGateway",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development"],
+	"alias": [
+		"LLM",
+		"OpenAI",
+		"Anthropic",
+		"Claude",
+		"Gemini",
+		"Groq",
+		"DeepSeek",
+		"Fallback",
+		"Router"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway#readme"
+			}
+		]
+	}
+}
