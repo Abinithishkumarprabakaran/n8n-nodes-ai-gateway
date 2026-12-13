@@ -7,6 +7,12 @@ updates:
     groups:
       minor-and-patch:
         update-types: ['minor', 'patch']
+    ignore:
+      # The n8n node build (@n8n/node-cli) compiles with the project's TypeScript,
+      # and TypeScript 7 breaks it (PR #5). Move to a new major by hand once the
+      # n8n tooling supports it.
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: 'github-actions'
     directory: '/'
