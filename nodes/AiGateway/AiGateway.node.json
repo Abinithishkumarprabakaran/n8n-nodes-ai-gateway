@@ -1,5 +1,5 @@
 {
-	"node": "@nithishkumarak/n8n-nodes-llm-gateway.aiGateway",
+	"node": "n8n-nodes-llm-router.aiGateway",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],

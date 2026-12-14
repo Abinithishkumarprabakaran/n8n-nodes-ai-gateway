@@ -4,9 +4,16 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-14
+
+### Changed
+
+- Published as `n8n-nodes-llm-router`, the package name from now on. No code changes.
+- The TypeScript build cache (`dist/tsconfig.tsbuildinfo`) is no longer included in the package.
+
 ## [0.1.0] - 2026-12-14
 
-First release, published as `@nithishkumarak/n8n-nodes-llm-gateway`.
+First release, published only as `@nithishkumarak/n8n-nodes-llm-gateway`, which is retired.
 
 ### Added
 

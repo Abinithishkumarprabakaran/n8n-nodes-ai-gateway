@@ -21,7 +21,7 @@ interface FakeOptions {
 const node: INode = {
 	id: 'node-1',
 	name: 'AI Gateway',
-	type: '@nithishkumarak/n8n-nodes-llm-gateway.aiGateway',
+	type: 'n8n-nodes-llm-router.aiGateway',
 	typeVersion: 1,
 	position: [0, 0],
 	parameters: {},

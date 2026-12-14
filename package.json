@@ -1,6 +1,6 @@
 {
-	"name": "@nithishkumarak/n8n-nodes-llm-gateway",
-	"version": "0.1.0",
+	"name": "n8n-nodes-llm-router",
+	"version": "0.1.1",
 	"description": "AI Gateway node for n8n: call OpenAI, Anthropic, Google Gemini, Groq and DeepSeek through one interface, with routing strategies, retries, automatic fallback, health checks and token/cost tracking",
 	"license": "MIT",
 	"homepage": "https://github.com/Abinithishkumarprabakaran/n8n-nodes-ai-gateway#readme",
