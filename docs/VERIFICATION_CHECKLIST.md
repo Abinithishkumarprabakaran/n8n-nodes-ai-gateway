@@ -6,7 +6,7 @@ Sources:
 - n8n's [submission guide](https://docs.n8n.io/integrations/creating-nodes/deploy/submit-community-nodes/)
 - the rules of `@n8n/eslint-plugin-community-nodes`, which `npm run lint` applies
 
-Status as of version 0.1.0.
+Status as of version 0.1.1, published to npm as `n8n-nodes-llm-router` on 14 December 2026.
 
 ## Summary
 
@@ -39,8 +39,8 @@ It can still be **published to npm and installed as an unverified community node
 | Codex file with community categories | ✅ | `AiGateway.node.json` → `Development` |
 | English UI text, n8n UX conventions | ✅ | Linted; display names in Title Case |
 | README in the package | ✅ | `README.md` |
-| Published via GitHub Actions with provenance | ⏳ Configured, not yet done | `.github/workflows/publish.yml`; see [PUBLISHING.md](PUBLISHING.md) |
-| `npx @n8n/scan-community-package n8n-nodes-llm-router` passes | ⏳ Not run | The scanner works on published packages |
+| Published via GitHub Actions with provenance | ✅ | 0.1.1 published by `.github/workflows/publish.yml` from commit `2cc04e2`; the npm package page shows the provenance badge. See [PUBLISHING.md](PUBLISHING.md) |
+| `npx @n8n/scan-community-package n8n-nodes-llm-router` passes | ✅ | 0.1.1: provenance check passed, source traced to `2cc04e2`, "passed all security checks" |
 | **One third-party service per package** | ❌ **Fails** | Five providers by design |
 | Does not compete with n8n paid features | ⚠️ Uncertain | n8n ships its own AI and model nodes |
 | Tested in a running n8n instance | ⏳ Not done | See the manual test plan in [PUBLISHING.md](PUBLISHING.md). What has run so far: the automated tests, lint, the build, and a load check. The load check loaded the built `dist/` node and resolved its parameters, credential display rules and per-operation options with `n8n-workflow`'s `NodeHelpers`. |
